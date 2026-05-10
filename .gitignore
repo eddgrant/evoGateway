@@ -7,6 +7,7 @@ old_*
 *.cfg
 *.json
 *.json.*
+!renovate.json
 *.bak
 *.sh
 *_
